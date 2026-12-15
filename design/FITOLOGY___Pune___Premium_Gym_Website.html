@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FITOLOGY – Pune | Build Your Body. Transform Your Life.</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-container-high": "#2a2a2a",
+            "inverse-on-surface": "#313030",
+            "on-primary": "#690006",
+            "on-error": "#690005",
+            "tertiary": "#6bd4f7",
+            "secondary-fixed-dim": "#c6c6c7",
+            "surface-container-low": "#1c1b1b",
+            "background": "#131313",
+            "on-primary-container": "#5c0004",
+            "secondary-fixed": "#e2e2e2",
+            "error": "#ffb4ab",
+            "surface-container-lowest": "#0e0e0e",
+            "primary-container": "#ff544b",
+            "on-surface": "#e5e2e1",
+            "primary": "#ffb4ab",
+            "outline": "#ae8883",
+            "on-surface-variant": "#e8bcb7",
+            "on-secondary-fixed-variant": "#454747",
+            "on-tertiary-container": "#002e3b",
+            "surface-container-highest": "#353534",
+            "primary-fixed-dim": "#ffb4ab",
+            "surface": "#131313",
+            "on-secondary": "#2f3131",
+            "primary-fixed": "#ffdad6",
+            "inverse-primary": "#c00014",
+            "outline-variant": "#5e3f3c",
+            "on-background": "#e5e2e1",
+            "inverse-surface": "#e5e2e1",
+            "on-secondary-fixed": "#1a1c1c",
+            "tertiary-container": "#239dbe",
+            "on-primary-fixed-variant": "#93000c",
+            "secondary": "#c6c6c7",
+            "surface-bright": "#3a3939",
+            "on-secondary-container": "#b4b5b5",
+            "on-primary-fixed": "#410002",
+            "secondary-container": "#454747",
+            "tertiary-fixed-dim": "#6bd4f7",
+            "error-container": "#93000a",
+            "on-tertiary": "#003543",
+            "on-error-container": "#ffdad6",
+            "surface-tint": "#ffb4ab",
+            "tertiary-fixed": "#b7eaff",
+            "surface-variant": "#353534",
+            "on-tertiary-fixed-variant": "#004e60",
+            "on-tertiary-fixed": "#001f28",
+            "surface-container": "#201f1f",
+            "surface-dim": "#131313"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "3rem",
+            "space-md": "1rem",
+            "margin-mobile": "1.5rem",
+            "gutter": "1.5rem",
+            "gutter-mobile": "1rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "headline-lg-mobile": ["Bebas Neue"],
+            "display-lg-mobile": ["Bebas Neue"],
+            "label-sm": ["Inter"],
+            "headline-md": ["Bebas Neue"],
+            "body-md": ["Inter"],
+            "label-lg": ["Inter"],
+            "display-lg": ["Bebas Neue"],
+            "headline-lg": ["Bebas Neue"],
+            "title-md": ["Inter"],
+            "headline-sm": ["Bebas Neue"],
+            "title-lg": ["Inter"],
+            "body-lg": ["Inter"]
+          },
+          "fontSize": {
+            "headline-lg-mobile": ["32px", { "lineHeight": "36px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "display-lg-mobile": ["44px", { "lineHeight": "46px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+            "headline-md": ["32px", { "lineHeight": "36px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg": ["64px", { "lineHeight": "64px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "headline-lg": ["48px", { "lineHeight": "50px", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "28px", "letterSpacing": "0.03em", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    @keyframes fadeUpIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .animate-fade-up-delay-1 {
+      opacity: 0;
+      animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.15s forwards;
+    }
+    .animate-fade-up-delay-2 {
+      opacity: 0;
+      animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    }
+    .animate-fade-up-delay-3 {
+      opacity: 0;
+      animation: fadeUpIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.45s forwards;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-primary-container selection:text-on-surface">
+<!-- 1. Sticky Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-surface-container-low dark:bg-surface-container-low">
+<nav class="sticky top-0 z-50 flex justify-between items-center w-full max-w-7xl mx-auto px-6 md:px-12 py-4">
+<a class="flex items-center gap-3 group" href="#home">
+<span class="w-9 h-9 rounded-lg bg-primary-container flex items-center justify-center text-on-surface transition-transform duration-200 group-hover:scale-105">
+<span class="material-symbols-outlined">fitness_center</span>
+</span>
+<span class="text-headline-md font-headline-md text-on-surface dark:text-on-surface tracking-wider font-bold">FITOLOGY</span>
+</a>
+<div class="hidden lg:flex items-center gap-8">
+<a class="text-label-lg font-label-lg text-primary-container dark:text-primary-container font-bold border-b-2 border-primary-container dark:border-primary-container pb-1 transition-colors duration-200" href="#home">Home</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#about">About Us</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#facilities">Facilities</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#programs">Programs</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#membership">Membership</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="text-label-lg font-label-lg text-on-surface-variant dark:text-on-surface-variant hover:text-on-surface dark:hover:text-on-surface transition-colors duration-200" href="#contact">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-flex items-center justify-center rounded-full bg-primary-container px-6 py-2.5 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200 active:scale-95" href="#contact">
+          JOIN FITOLOGY
+        </a>
+<button aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg bg-surface-container text-on-surface hover:text-primary-container transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Menu Drawer -->
+<div class="hidden lg:hidden bg-surface-container-low px-6 pb-6 pt-2 space-y-3" id="mobile-menu">
+<a class="block py-2 text-label-lg font-label-lg text-primary-container font-bold" href="#home">Home</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#about">About Us</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#facilities">Facilities</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#programs">Programs</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#membership">Membership</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#gallery">Gallery</a>
+<a class="block py-2 text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface" href="#contact">Contact</a>
+<a class="mt-3 inline-flex w-full items-center justify-center rounded-full bg-primary-container px-6 py-3 text-label-lg font-label-lg text-on-surface" href="#contact">
+        JOIN FITOLOGY
+      </a>
+</div>
+</header>
+<main>
+<!-- 2. Full-Screen Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-surface-container-lowest" id="home">
+<img class="absolute inset-0 w-full h-full object-cover opacity-45" data-alt="Dramatic wide-angle cinematic photograph of a luxury dark-mode fitness studio interior in Pune with sleek black Olympic barbells, squat racks, and moody electric red rim lighting cutting through deep charcoal shadows. High-contrast athletic atmosphere, crisp architectural lines, and intense discipline." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAt_3-1IkWe1i1nGudYNVaEToxJt35FkBXtWvJawzxo0ITozW6-8jilbxifndXqjEAOSAkL-Q5p0CP7WTDPbr7yyFY4JJf5dfK9UkW8npR43UZTRktgYCJB-rhHvExucJHGQuMRkB06s8PLHDPuACG5e7R20inY-4sHEmupapV0pAEPjxg9dT6bwCKv2Lo4Bc6ItDS_8wxW7qSca7034IqkxEQCFpXuzsQdr-1sab0"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/70 to-surface-container-lowest/80"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-transparent to-primary-container/10"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-24 w-full">
+<div class="max-w-3xl space-y-6">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container/90 border border-outline-variant/40 animate-fade-up">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">PUNE'S PREMIER FITNESS DESTINATION</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface tracking-wide animate-fade-up-delay-1">
+            BUILD YOUR BODY.<br/>
+<span class="text-primary-container">TRANSFORM YOUR LIFE.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl animate-fade-up-delay-2">
+            Your fitness journey starts here. Train harder, get stronger and become the best version of yourself with FITOLOGY.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2 animate-fade-up-delay-3">
+<a class="inline-flex items-center justify-center rounded-full bg-primary-container px-8 py-3.5 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200 active:scale-95" href="#contact">
+              JOIN FITOLOGY
+            </a>
+<a class="inline-flex items-center justify-center rounded-full bg-surface-container px-8 py-3.5 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary-container transition-all duration-200" href="#facilities">
+              EXPLORE OUR GYM
+            </a>
+</div>
+<p class="pt-4 font-headline-sm text-headline-sm text-on-surface-variant tracking-widest animate-fade-up-delay-3">
+            YOUR FITNESS. YOUR STRENGTH. YOUR FITOLOGY.
+          </p>
+</div>
+</div>
+<a aria-label="Scroll to About" class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1 text-on-surface-variant hover:text-primary-container transition-colors animate-bounce" href="#about">
+<span class="font-label-sm text-label-sm tracking-widest">SCROLL</span>
+<span class="material-symbols-outlined">keyboard_arrow_down</span>
+</a>
+</section>
+<!-- 3. About Fitology -->
+<section class="py-20 md:py-28 bg-background" id="about">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-6 space-y-6">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">ABOUT FITOLOGY</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              MORE THAN A GYM. IT'S A LIFESTYLE.
+            </h2>
+<p class="font-body-lg text-body-lg text-secondary leading-relaxed">
+              Welcome to FITOLOGY, your destination for fitness, strength and personal transformation in Pune. We believe fitness is not just about building muscles; it is about building confidence, discipline and a healthier lifestyle. Whether you are starting your fitness journey or looking to take your training to the next level, FITOLOGY aims to provide an energetic and motivating environment to help you work towards your goals.
+            </p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 rounded-full bg-primary-container px-7 py-3 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200" href="#programs">
+<span>DISCOVER FITOLOGY</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40">
+<img class="w-full h-[420px] object-cover" data-alt="Editorial photograph of a disciplined athlete training inside a modern dark-themed gym with matte black dumbbells and dramatic overhead spotlighting. Deep charcoal tones, subtle electric red accent reflections on metallic equipment, conveying quiet luxury and raw athletic focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6M2EjuUd0eWhZPmlSiypKtz07w53hlT-jpFXbft2VA_fcj_XLFuyPq-QJuk9Ql3md6LUDNEBwsHO19ZOSbB9iZ_Z_mEMBclxMwpKe5lDPa_SYNLQ7DJSSdrzz_VM5aPManEN3DqJQaZItLNl-RI9SuxMhhxoXHCVgchq8q8WOw1BYVeP5YNpoZNbNK3LEzAtZsiqxcmwQk8VqRigvPx--5MAbt9Gs6SsmlBOFrgw"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Why Choose Fitology? -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="facilities">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">WHY CHOOSE FITOLOGY?</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            BUILT FOR PERFORMANCE &amp; DISCIPLINE
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">apartment</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Modern Fitness Environment</h3>
+<p class="font-body-md text-body-md text-secondary">Clean, spacious training zones engineered with contemporary equipment and motivating lighting.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">exercise</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Strength Training</h3>
+<p class="font-body-md text-body-md text-secondary">Dedicated free weights, Olympic racks, and resistance machines for progressive overload.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">directions_run</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cardio Training</h3>
+<p class="font-body-md text-body-md text-secondary">High-performance treadmills, bikes, and conditioning zones to elevate endurance and stamina.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">sports</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Personal Training Guidance</h3>
+<p class="font-body-md text-body-md text-secondary">Structured one-on-one coaching focused on proper form, accountability, and steady progress.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Supportive Fitness Community</h3>
+<p class="font-body-md text-body-md text-secondary">Train alongside driven individuals who push each other to stay consistent every single day.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 hover:border-primary-container transition-colors duration-200 space-y-4">
+<div class="w-12 h-12 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined">track_changes</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Goal-Oriented Workouts</h3>
+<p class="font-body-md text-body-md text-secondary">Tailored routines designed around fat loss, muscle hypertrophy, athletic conditioning, or mobility.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Fitness Programs -->
+<section class="py-20 md:py-28 bg-background" id="programs">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">FITNESS PROGRAMS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            TRAIN WITH PURPOSE
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Program 1 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="High-contrast dark-mode fitness photograph of an athlete performing heavy barbell weight training in a sleek charcoal gym with subtle red accent lighting and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0-KbUfSBfkKJhrsgwKnwryVJ5UWCTV4_-BEv2scS7UmHwfdLQaXwdZP4OzfO9u_HPzWsuioLT_8PHL5WtjRvdyPxXp3V8VJ6Sunf5YJnqUBvjb9YBNc829zWA7wvQEfyq6MnjGM04agxF7gMGQEaCuhkrk3f2dgP4jI-gwJ-pi8Rw96ZlNekuoyzcwk1AYwnKx4snHjNqhqEc6OzVHFxIOCBqOOIDWyklN4OVpMI"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Weight Training</h3>
+<p class="font-body-md text-body-md text-secondary">Master compound lifts and targeted resistance exercises to build foundational power and physique.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program 2 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="Moody athletic photograph of a person executing a deadlift with matte black plates in a minimalist dark gym illuminated by dramatic overhead spotlighting and electric red rim light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyWP95n2m47qwkVvqun7akVYrUZpAKzleRD4shAaTbQrlWMl6Ew4xLxw7txH-Adb_flDcQ7PwY3UTqJtMl-1eyh87y5upNKMPZ1ee8ImcLadFacHBp7KqY9ugy3-V9m2fzOctU-94pVgskPaymkQX5wZoAI4iZrO5cgI0HF3ajhnQIPSHnOzalc6cyCj41EEHXQe24Tn1eXeNBS4S__qRjynjlZF8r7sF4i8KT4so"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Strength Training</h3>
+<p class="font-body-md text-body-md text-secondary">Structured progressive overload programming engineered to maximize raw strength and joint stability.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program 3 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="Focused close-up gym photograph of an athlete curling heavy dumbbells in a deep black studio environment with subtle red neon glow and high-contrast shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZP_Y6sBFuoK6EQjQpBfsVKkwpx7n7dggTJyb0lujb2pexb3f26efduM0TWFsot0DSBFSgwMfu-HZK40BqNjr9GmIzYd7gBkTt3eyOGxZspZexnmQgSvjP-u7ztLLMsfVTM15aiKFZQLHqIEfR08KjCRGgKYzgNM4Onb6oMdqO-MvsXZ0HLdPx7ZyGObnHOukhlN4-mWjKDtvnL6cNlShDFxN3FUxG6eSGI_gJvuc"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Muscle Building</h3>
+<p class="font-body-md text-body-md text-secondary">Hypertrophy-focused training splits designed for lean muscle growth, symmetry, and definition.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program 4 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="Dynamic dark-mode fitness photograph of kettlebell conditioning and metabolic circuit training on black rubber flooring with crisp red accent lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWNvpXNC7jzYLsG3qNqJbhlJNxRfaUdHM0zWudDDHRBvNESEx-qKbx-YX0mlcPNeU8zIAj3EsbB8sFbVXRcGEDvvF-nX96Tqnjq1lOU8N_M9lUJ1b4sZTzLW5bVpQzCleZ0e39CCYH1R0oBGQrRewDcL_Wh9q6Nr49soCWvoUpoWCsABctwgXyq9wIv-cS7f-oPEDztNSwQooJVXvrQ2cQgfBJfmg9zslcRzUuAYY"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Weight Management</h3>
+<p class="font-body-md text-body-md text-secondary">Sustainable fat-loss and metabolic conditioning workouts paired with practical lifestyle habits.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program 5 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="Cinematic photograph of an athlete sprinting on a modern dark treadmill inside a luxury fitness club with deep charcoal walls and electric red ambient glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLeDDq2zsOYSZSE-gXJada2JXAQdxIbKT1Y7uXwkCTPbWnM4pRmOVT-NmqINTpCYLWHnSp82QvQ92CE5-8Xsc15jbt5axW-dypKxnfo-vBHs6l3wLTYua0yaxMwK5PFJG47mtGZkhWqcGkRdNvEY7qN6gLErIxoMqnx4inbIUm4NFa4eGGkJqGGdFUYFY-uZNyD6JtK_4UNc4L97tuoScTcpn9CgrusjN686XQoFo"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Cardio Fitness</h3>
+<p class="font-body-md text-body-md text-secondary">High-energy endurance and heart-rate conditioning sessions to boost stamina and recovery.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Program 6 -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 flex flex-col">
+<img class="w-full h-52 object-cover" data-alt="Editorial photograph of a personal trainer guiding an athlete through a barbell movement in a dark, minimalist luxury gym with subtle red lighting accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA1PKllc3KjEvWbuEuRwkL_J1f8Iz6zhtiQqGODW3euqmBG4dRiksuv30rsi8tI_T13aN3JgeE6RKEE2W656xQw8KdBu8U-wCirldW_Ezs_G8jn0Ab0Qp2iY2VrB7hEJP9M71DVw4_zYdcpyqsNnHMCHm0hH6yoWGzBDZ3zG6HMxr5WYtZ21sPR6VuZ9terP1gKCohFfVGpCuuaT_NPN5ncHVsdiJDaialECAkzJ7E"/>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Personal Training</h3>
+<p class="font-body-md text-body-md text-secondary">Dedicated one-on-one coaching customized to your body, schedule, and performance milestones.</p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-label-lg font-label-lg text-primary-container hover:text-primary transition-colors" href="#contact">
+<span>Learn More</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Membership Plans -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="membership">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">MEMBERSHIP PLANS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            CHOOSE YOUR COMMITMENT
+          </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+<!-- Plan 01 -->
+<div class="p-8 rounded-xl bg-surface-container border border-outline-variant/40 flex flex-col justify-between space-y-8">
+<div class="space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">PLAN 01</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">BASIC MEMBERSHIP</h3>
+</div>
+<div class="pt-2 border-t border-outline-variant/30 space-y-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Gym access</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">General workout guidance</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">schedule</span>
+<span class="font-body-md text-body-md text-secondary">Membership duration: To be confirmed</span>
+</div>
+</div>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant/30">
+<p class="font-title-md text-title-md text-on-surface">Price: <span class="text-primary-container">Contact us</span></p>
+<a class="inline-flex w-full items-center justify-center rounded-full bg-surface-container-high px-6 py-3 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary-container transition-all duration-200" href="#contact">
+                ENQUIRE NOW
+              </a>
+</div>
+</div>
+<!-- Plan 02 -->
+<div class="p-8 rounded-xl bg-surface-container border border-outline-variant/40 flex flex-col justify-between space-y-8">
+<div class="space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-widest">PLAN 02</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">PRO MEMBERSHIP</h3>
+</div>
+<div class="pt-2 border-t border-outline-variant/30 space-y-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Gym access</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Training guidance</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-on-surface-variant">add_circle</span>
+<span class="font-body-md text-body-md text-secondary">Additional benefits: To be confirmed</span>
+</div>
+</div>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant/30">
+<p class="font-title-md text-title-md text-on-surface">Price: <span class="text-primary-container">Contact us</span></p>
+<a class="inline-flex w-full items-center justify-center rounded-full bg-surface-container-high px-6 py-3 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary-container transition-all duration-200" href="#contact">
+                ENQUIRE NOW
+              </a>
+</div>
+</div>
+<!-- Plan 03 (Highlighted) -->
+<div class="p-8 rounded-xl bg-surface-container border-2 border-primary-container flex flex-col justify-between space-y-8 relative">
+<span class="absolute -top-3.5 right-6 px-3 py-1 rounded-full bg-primary-container text-label-sm font-label-sm text-on-surface">RECOMMENDED</span>
+<div class="space-y-6">
+<div>
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">PLAN 03</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mt-1">PREMIUM MEMBERSHIP</h3>
+</div>
+<div class="pt-2 border-t border-outline-variant/30 space-y-3">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Gym access</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Personalised training benefits: To be confirmed</span>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">check_circle</span>
+<span class="font-body-md text-body-md text-on-surface">Additional benefits: To be confirmed</span>
+</div>
+</div>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant/30">
+<p class="font-title-md text-title-md text-on-surface">Price: <span class="text-primary-container">Contact us</span></p>
+<a class="inline-flex w-full items-center justify-center rounded-full bg-primary-container px-6 py-3 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200" href="#contact">
+                ENQUIRE NOW
+              </a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Meet Our Trainers -->
+<section class="py-20 md:py-28 bg-background">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">MEET OUR TRAINERS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            GUIDED BY EXPERIENCE
+          </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40">
+<img class="w-full h-80 object-cover" data-alt="Editorial portrait photograph of a confident athletic male strength coach standing in a dark luxury gym with dramatic charcoal background and subtle electric red rim lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1BLx68c-7enN6vBpR1rJkvtMUaoZdTDKI5Zv5oy97ve153jhAuxiCo_wBP1XBZyfw2_YK40Jxvf3qmFJMoL_QyGmZh2Ng2D9hkSZas0fLFiEQN8bwbDxZKIj_xgb34mO5IwyOIYQ9rgQg5SAVVIkN3tSfmvXpgetT89rzUosnmY5jV8D4zVxwbeVevjyZpeQdJavpLGOemfQ8tRclE-XU-ZNh7QKaT7zxw64HTQA"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trainer Name — Lead Strength Coach</h3>
+<p class="font-label-sm text-label-sm text-primary-container">Specialisation: Strength &amp; Conditioning</p>
+<p class="font-body-md text-body-md text-secondary pt-1">Focused on foundational barbell mechanics, progressive overload, and building resilient everyday athletes.</p>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40">
+<img class="w-full h-80 object-cover" data-alt="Editorial portrait photograph of a focused female fitness coach in sleek black athletic wear inside a dark minimalist gym with subtle red accent lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmUyCgRQWDQRJ1YiITYavbrIHCP-1y2MxUzBoBU2aKxX68UafLntCM9IXWRrkhqLHJgK6a6y8XVzj-8kKqviTwTpM0JFQE6tAOTIGJOCSpQdgUg5iYMTzkfJO-FUhzJFAARUqHCZQWrUwyPTnl8m6rGkL-xNLTKaAakJEH8OUgLbHAfZtb3Jt_KSvNz64dDEoJ0pojta3BKoq7wRVwZsxLF-0lnMhIh54zO6P6Vy0"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trainer Name — Conditioning Coach</h3>
+<p class="font-label-sm text-label-sm text-primary-container">Specialisation: Weight Management &amp; Cardio</p>
+<p class="font-body-md text-body-md text-secondary pt-1">Dedicated to high-energy metabolic conditioning, sustainable fat loss, and empowering member confidence.</p>
+</div>
+</div>
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40">
+<img class="w-full h-80 object-cover" data-alt="Editorial portrait photograph of an athletic personal trainer in a dark-mode fitness studio with matte black weights behind him and crisp red edge lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBf-WR1CWExhwV90H-LA2TYiWr4EAGy-Lm17xdL0ShUiHEO_xdsLX1EetBVIWbqEjOeuoTi88RSB35TJSWMWKJwP_u8VG0iiqmNqrxEZDTkomEKPxpNwxNDiO0TYbvrKCL_3KJLtq0hK4kOLf5oZWMkdbFL5IFbLMCjuBUql5wDY9yoBV_P9udo3cN2Ddlsyb0DD-mz7sfyu0cLbnyOKcMi2MZuLlwtR6qzYkcnO8o"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Trainer Name — Personal Trainer</h3>
+<p class="font-label-sm text-label-sm text-primary-container">Specialisation: Muscle Building &amp; Mobility</p>
+<p class="font-body-md text-body-md text-secondary pt-1">Helping members sculpt lean muscle through structured hypertrophy routines and injury-free movement.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Fitness Gallery -->
+<section class="py-20 md:py-28 bg-surface-container-low" id="gallery">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">FITNESS GALLERY</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            INSIDE FITOLOGY
+          </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Gym Interior" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Wide architectural photograph of a modern dark-mode gym interior with rows of matte black benches, dumbbells, and electric red LED ceiling accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPraGyPt33dNQ3hrc6vGcKwkN7gxg1SbvRj0PnRTBFVjEpsEOI5OygPXAVFe8LqTjvLx8YXa2kVIuVWjod199PDkgbMSXq3nCQ4KqsFFN7dwn-2EU_g64UXHu9lSqYhuzz0f8iL9mfHJIgbEPkia0xVwMELbPWovUr5p2szvO3HtiMXTkrIi7Ul993ScOHNryAInS36TaM90HGNxG_jW8-Vbr_mwunBgSLr10ex-w"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Gym Interior</span>
+</div>
+</button>
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Weight Training" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Close-up action photograph of hands chalking up before lifting heavy black Olympic plates in a dark gym with dramatic red rim light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrDMjcGAtGeGWE3Ybkx-xu8qZLrIgDeh9JmiUkI3eCgrdXIDjfdAC0xM2mQ4sGPbW6-Pkl2fqHUTJbEz1w4Y9bSleTpsHhNYV3Yo79jPcyWp0ijPioqhamQxhn5oSmfMQGJcEEu--CCSy8k5JnWfnTbNAFhwStYEbC7SkVdH_vZAYrUuBFrs3kxHnUyL34vURWmlcc4edTVMe_N0Vd8invTPY19-torw2M56VIO98"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Weight Training</span>
+</div>
+</button>
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Cardio Workout" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="High-energy photograph of an athlete pushing through an intense cardio sprint on a sleek black treadmill in a dark studio." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi0DzLFvcZX_BMTTYed1w1UNzwqyjGplrZmEsqNUbYXAY7RSTv20SVxClou-LiTs0o6bIlWaAW9BHtCGGkMp0wtRUAerxIyDuqmYe4IMhzZD5PloEjMmKRQlzDMwOKWQPb8KGIOjDC3XNQI9v99tplK2FxVXaxR5RqlxkVWzmONvHhoQffzz6R5D1yKTGMvpSls3QD3-9vm9n5zMIngrFN2xc1-Zq0cRycoXQTZN4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Cardio Workout</span>
+</div>
+</button>
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Strength Training" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Dramatic dark-mode photograph of a squat rack loaded with matte black bumper plates under focused overhead spotlighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCImY3FmGtAD-bbD3xtXCeHp8CgzUw66wunMdLfHr00xTQOKry02_ptdJGrWnkPLT6Zu5OcFeXB1GJoNkvfa6GHGUfCeTknkFk2KjKvqaRkc-jku9Ibt6OssX8w8CLmCS8VeD_monwuchysMGrWDFliWA_3DbT8ueOStOgRyzIa7OvhexbkuxCvjvwrS7zVxjiCYKNpXMFlSgTp56SiEaZhgCPF_EFvA-60oYpb8pA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Strength Training</span>
+</div>
+</button>
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Fitness Lifestyle" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Lifestyle photograph of a disciplined gym member resting between sets with a matte black water bottle in a dark-themed fitness club." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDsltDvXYNo0_NKwGMwdZW0lCXSKga0aGxyhHTdpdrz0tZblLr6RwxqQmzn5Oe-dwRFOCIeJKwOR0ioGqY7IGJGU1KdM6AGWGbL2CmCsmX7ihXJ7aKoxZmbOgUpZJGnLvPIKJ8r7ru2jhXOWhdV3ev8uUnZ5X857kGC8m-gVbc797L3XB3OzOjomYVDZAwrxfAiDr-NLl9D4-Un7zKw60WTC7nf9FzR5hnL2c253zI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Fitness Lifestyle</span>
+</div>
+</button>
+<button class="gallery-item group relative rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40 text-left" data-title="Training Environment" type="button">
+<img class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-105" data-alt="Atmospheric wide shot of an expansive dark training floor with kettlebells, turf track, and subtle red ambient lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnYU4KYOr4DsiDT23BudxDwEe0EXBRb7pRjQmQnHZzJ7pTBfnr7xzn236ayq5brkjYta1Cw0xIH057Q8Pz_aH8T6b92_YYQ2dXvFR_FQql_y24bbwQUxv_DLuCyj6D137ThxgV1mrAjlc2s5ouaJowHG8fN4WGBrdzrcY7WYrjtu7_aiToKtdTrMjJiLHeKxKSuOdzXX5-Z6E4klioDTJTMe-fh7tDdR_V4ISpSsU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent flex items-end p-5">
+<span class="font-headline-sm text-headline-sm text-on-surface">Training Environment</span>
+</div>
+</button>
+</div>
+</div>
+</section>
+<!-- 9. Member Testimonials -->
+<section class="py-20 md:py-28 bg-background">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">MEMBER TESTIMONIALS</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+              REAL PEOPLE. REAL FITNESS JOURNEYS.
+            </h2>
+</div>
+<div class="flex items-center gap-3">
+<button aria-label="Previous Testimonial" class="w-11 h-11 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary-container hover:text-primary-container transition-colors" id="prev-testimonial" type="button">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button aria-label="Next Testimonial" class="w-11 h-11 rounded-full bg-surface-container border border-outline-variant flex items-center justify-center text-on-surface hover:border-primary-container hover:text-primary-container transition-colors" id="next-testimonial" type="button">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="p-8 md:p-12 rounded-xl bg-surface-container border border-outline-variant/40 space-y-6" id="testimonial-card">
+<div class="flex items-center gap-4">
+<div class="w-14 h-14 rounded-full bg-primary-container flex items-center justify-center font-headline-sm text-headline-sm text-on-surface" id="testimonial-avatar">
+              AK
+            </div>
+<div>
+<h3 class="font-title-lg text-title-lg text-on-surface" id="testimonial-name">Aarav Kulkarni</h3>
+<p class="font-label-sm text-label-sm text-primary-container">FITOLOGY Member</p>
+</div>
+</div>
+<p class="font-body-lg text-body-lg text-secondary italic" id="testimonial-quote">
+            "The atmosphere at FITOLOGY keeps me consistent every morning. Clean equipment, focused energy, and trainers who genuinely care about your form and progress."
+          </p>
+</div>
+</div>
+</section>
+<!-- 10. Call-to-Action Section -->
+<section class="relative py-24 md:py-32 overflow-hidden bg-surface-container-lowest">
+<img class="absolute inset-0 w-full h-full object-cover opacity-35" data-alt="High-impact dark-mode gym photograph with dramatic electric red lighting illuminating heavy barbells and athletic silhouettes in a luxury fitness club." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtZr9RgB-oni9eKgY4eKX2QSeK8s9Cg_cmpqOYTlrMxJqahPhQve72EBPzYw95SXrJjxwR0edZwXcqmlt5bKnq_hCiv6o8xKCjmxkh0pQkt-0jg3AhmdPPqof7h5knmTr6ZGcVGkwmIRrDtIkCsMK5QZ7awTyKc6pryyMt_6t8B66BzHPwlnyBXYgeGJqBDw07Mo2LnkxmMIJtKW-JtC3tTY6--6-AQ8w4XVGSh5M"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-primary-container/25"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 text-center space-y-6">
+<h2 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface">
+          STOP WAITING. <span class="text-primary-container">START TRANSFORMING.</span>
+</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-2xl mx-auto">
+          Your stronger, healthier and more confident self starts with one decision. Take the first step today.
+        </p>
+<div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+<a class="inline-flex items-center justify-center rounded-full bg-primary-container px-8 py-3.5 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200" href="#contact">
+            JOIN FITOLOGY
+          </a>
+<a class="inline-flex items-center justify-center gap-2 rounded-full bg-surface-container px-8 py-3.5 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container hover:text-primary-container transition-all duration-200" href="https://wa.me/918876924384?text=Hello%20FITOLOGY%21%20I%20found%20your%20website%20and%20would%20like%20to%20know%20more%20about%20gym%20membership%20and%20training%20programs." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>CHAT ON WHATSAPP</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 11. Contact Section -->
+<section class="py-20 md:py-28 bg-background" id="contact">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="max-w-2xl mb-14 space-y-3">
+<span class="font-label-sm text-label-sm text-primary-container tracking-widest">CONTACT US</span>
+<h2 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-lg md:text-headline-lg text-on-surface">
+            LET'S START YOUR FITNESS JOURNEY.
+          </h2>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left: Contact Info & Map -->
+<div class="lg:col-span-5 space-y-8">
+<div class="p-6 rounded-xl bg-surface-container border border-outline-variant/40 space-y-5">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">FITOLOGY</h3>
+<div class="space-y-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container">location_on</span>
+<p class="font-body-md text-body-md text-secondary">Jambhulwadi Road, Shani Nagar, Pune, Maharashtra 411046, India.</p>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">call</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary-container transition-colors" href="tel:+918876924384">+91 8876924384</a>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary-container">mail</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary-container transition-colors" href="mailto:fitology13@gmail.com">fitology13@gmail.com</a>
+</div>
+</div>
+<div class="flex flex-wrap gap-3 pt-2">
+<a class="inline-flex items-center gap-2 rounded-full bg-primary-container px-5 py-2.5 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-colors" href="tel:+918876924384">
+<span class="material-symbols-outlined">call</span>
+<span>Call Now</span>
+</a>
+<a class="inline-flex items-center gap-2 rounded-full bg-surface-container-high px-5 py-2.5 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container transition-colors" href="https://wa.me/918876924384" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>WhatsApp</span>
+</a>
+<a class="inline-flex items-center gap-2 rounded-full bg-surface-container-high px-5 py-2.5 text-label-lg font-label-lg text-on-surface border border-outline-variant hover:border-primary-container transition-colors" href="mailto:fitology13@gmail.com">
+<span class="material-symbols-outlined">mail</span>
+<span>Email</span>
+</a>
+</div>
+</div>
+<!-- Google Maps Location Placeholder -->
+<div class="rounded-xl overflow-hidden bg-surface-container border border-outline-variant/40">
+<img class="w-full h-56 object-cover" data-alt="Clean dark-mode architectural street map of Jambhulwadi Road, Shani Nagar, Pune 411046 with subtle charcoal roads and an electric red location pin marking FITOLOGY." data-location="Jambhulwadi Road, Shani Nagar, Pune 411046" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDaGBPfr39cV4htvTyI1fnSHogHIvfDrz6bJh37uabgfl5rtmTDuPh7jQq_aTOZcAvxTGGl1EEoxKeOIrBCELGflvKI03mioHEU5Yfu-MRB3LbHZDqh2lECGqzoEmu9E-N2fTfaXezJpINKIsWuqlNk6CFmKs-CUDqzetx2Ru0FGzRtEwytoBOg36nUGDN8WMOYjlHZ9y6Lkn1KscNoMqCer8DFDSwbf5IITR4_XNQ"/>
+</div>
+</div>
+<!-- Right: Enquiry Form -->
+<div class="lg:col-span-7">
+<form class="p-8 rounded-xl bg-surface-container border border-outline-variant/40 space-y-6" id="enquiry-form" novalidate="">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="full-name">FULL NAME</label>
+<input class="w-full rounded-lg bg-surface-container-low border border-outline-variant/60 px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="full-name" name="fullName" placeholder="Enter your full name" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="mobile-number">MOBILE NUMBER</label>
+<input class="w-full rounded-lg bg-surface-container-low border border-outline-variant/60 px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="mobile-number" name="mobileNumber" placeholder="+91 98765 43210" required="" type="tel"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="email-address">EMAIL ADDRESS</label>
+<input class="w-full rounded-lg bg-surface-container-low border border-outline-variant/60 px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="email-address" name="emailAddress" placeholder="you@example.com" required="" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="fitness-goal">FITNESS GOAL</label>
+<select class="w-full rounded-lg bg-surface-container-low border border-outline-variant/60 px-4 py-3 text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="fitness-goal" name="fitnessGoal" required="">
+<option value="">Select a goal</option>
+<option value="Weight Training">Weight Training</option>
+<option value="Strength Training">Strength Training</option>
+<option value="Muscle Building">Muscle Building</option>
+<option value="Weight Management">Weight Management</option>
+<option value="Cardio Fitness">Cardio Fitness</option>
+<option value="Personal Training">Personal Training</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block font-label-sm text-label-sm text-on-surface-variant" for="message">MESSAGE</label>
+<textarea class="w-full rounded-lg bg-surface-container-low border border-outline-variant/60 px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="message" name="message" placeholder="Tell us about your fitness goals or preferred membership plan..." required="" rows="4"></textarea>
+</div>
+<p class="hidden font-body-md text-body-md" id="form-feedback"></p>
+<button class="inline-flex w-full sm:w-auto items-center justify-center rounded-full bg-primary-container px-8 py-3.5 text-label-lg font-label-lg text-on-surface hover:bg-primary hover:text-on-primary transition-all duration-200 active:scale-95" type="submit">
+                SEND ENQUIRY
+              </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 12. Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest w-full">
+<div class="w-full max-w-7xl mx-auto px-6 md:px-12 py-12 flex flex-col gap-10">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-4 space-y-4">
+<span class="text-headline-md font-headline-md text-on-surface dark:text-on-surface tracking-wider font-bold">FITOLOGY</span>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            A modern fitness centre in Pune dedicated to strength, conditioning, and personal transformation.
+          </p>
+<div class="flex items-center gap-4 pt-1">
+<a aria-label="Instagram" class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm text-label-sm" href="#contact">Instagram</a>
+<a aria-label="Facebook" class="text-on-surface-variant hover:text-primary-container transition-colors font-label-sm text-label-sm" href="#contact">Facebook</a>
+</div>
+</div>
+<div class="md:col-span-4 space-y-3">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">NAVIGATION</h4>
+<div class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="font-body-md text-body-md text-primary-container font-bold" href="#home">Home</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#about">About Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#facilities">Facilities</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#programs">Programs</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#membership">Membership</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#gallery">Gallery</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary-container transition-colors" href="#contact">Contact</a>
+</div>
+</div>
+<div class="md:col-span-4 space-y-2">
+<h4 class="font-headline-sm text-headline-sm text-on-surface">VISIT US</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">Jambhulwadi Road, Shani Nagar, Pune, Maharashtra 411046, India.</p>
+<p class="font-body-md text-body-md text-on-surface-variant">+91 8876924384</p>
+<p class="font-body-md text-body-md text-on-surface-variant">fitology13@gmail.com</p>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/30 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2026 FITOLOGY. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+<!-- Lightbox Modal -->
+<div class="hidden fixed inset-0 z-50 bg-background/90 flex items-center justify-center p-6" id="gallery-lightbox">
+<div class="relative max-w-4xl w-full bg-surface-container rounded-xl overflow-hidden border border-outline-variant">
+<button aria-label="Close Lightbox" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-surface-container-high text-on-surface flex items-center justify-center hover:text-primary-container" id="close-lightbox" type="button">
+<span class="material-symbols-outlined">close</span>
+</button>
+<img alt="Gallery Preview" class="w-full max-h-[768px] object-cover" id="lightbox-img" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXrmWcUpmlTVH8CeOiw4dnRNXAqYm_LpjUDzchGnCIQ9Kpot8YB0KPv87GFllnem5Df1dnTAjw_-K4dG3PFEP1Ct9ITq3sU0VvrqiECp-BRB7jO73Kskoh0YXgIx4invjdOTtCP5ZhbY2vZ0xnKsSitVZGir5ALVWdroSsVDAxm__YaRfukIczkujoV-uAqI9mXhNaOQqshzGWiNFmn-PfYcPv3exkVijZCaWfxrA"/>
+<div class="p-4">
+<p class="font-headline-sm text-headline-sm text-on-surface" id="lightbox-title"></p>
+</div>
+</div>
+</div>
+<!-- 13. Floating WhatsApp Button -->
+<a aria-label="Chat on WhatsApp" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-primary-container text-on-surface flex items-center justify-center shadow-lg hover:bg-primary hover:text-on-primary transition-all duration-200 hover:scale-105" href="https://wa.me/918876924384?text=Hello%20FITOLOGY%21%20I%20found%20your%20website%20and%20would%20like%20to%20know%20more%20about%20gym%20membership%20and%20training%20programs." rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+</a>
+<script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Gallery Lightbox
+    const lightbox = document.getElementById('gallery-lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const closeLightbox = document.getElementById('close-lightbox');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        const img = item.querySelector('img');
+        lightboxImg.src = img.src;
+        lightboxTitle.textContent = item.dataset.title;
+        lightbox.classList.remove('hidden');
+      });
+    });
+
+    closeLightbox.addEventListener('click', () => lightbox.classList.add('hidden'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.add('hidden');
+    });
+
+    // Testimonial Carousel
+    const testimonials = [
+      {
+        avatar: 'AK',
+        name: 'Aarav Kulkarni',
+        quote: '"The atmosphere at FITOLOGY keeps me consistent every morning. Clean equipment, focused energy, and trainers who genuinely care about your form and progress."'
+      },
+      {
+        avatar: 'SP',
+        name: 'Sneha Patil',
+        quote: '"Joining FITOLOGY transformed my daily routine. The supportive community and structured strength sessions helped me build confidence I never had before."'
+      },
+      {
+        avatar: 'RD',
+        name: 'Rohan Deshmukh',
+        quote: '"Best training environment in Shani Nagar. Everything feels purposeful, from the weight floor to the personal training guidance."'
+      }
+    ];
+    let currentTestimonial = 0;
+    const avatarEl = document.getElementById('testimonial-avatar');
+    const nameEl = document.getElementById('testimonial-name');
+    const quoteEl = document.getElementById('testimonial-quote');
+
+    function renderTestimonial(idx) {
+      avatarEl.textContent = testimonials[idx].avatar;
+      nameEl.textContent = testimonials[idx].name;
+      quoteEl.textContent = testimonials[idx].quote;
+    }
+
+    document.getElementById('prev-testimonial').addEventListener('click', () => {
+      currentTestimonial = (currentTestimonial - 1 + testimonials.length) % testimonials.length;
+      renderTestimonial(currentTestimonial);
+    });
+    document.getElementById('next-testimonial').addEventListener('click', () => {
+      currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+      renderTestimonial(currentTestimonial);
+    });
+
+    // Enquiry Form Client-Side Validation
+    const enquiryForm = document.getElementById('enquiry-form');
+    const formFeedback = document.getElementById('form-feedback');
+
+    enquiryForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('full-name').value.trim();
+      const mobile = document.getElementById('mobile-number').value.trim();
+      const email = document.getElementById('email-address').value.trim();
+      const goal = document.getElementById('fitness-goal').value;
+      const message = document.getElementById('message').value.trim();
+
+      formFeedback.classList.remove('hidden', 'text-error', 'text-tertiary');
+
+      if (!name || !mobile || !email || !goal || !message) {
+        formFeedback.textContent = 'Please complete all required fields before submitting.';
+        formFeedback.classList.add('text-error');
+        return;
+      }
+
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        formFeedback.textContent = 'Please enter a valid email address.';
+        formFeedback.classList.add('text-error');
+        return;
+      }
+
+      formFeedback.textContent = 'Thank you! Your enquiry has been received. Our FITOLOGY team will contact you shortly.';
+      formFeedback.classList.add('text-tertiary');
+      enquiryForm.reset();
+    });
+  </script>
+</body></html>

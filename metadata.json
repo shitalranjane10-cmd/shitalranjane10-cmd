@@ -1,0 +1,6 @@
+{
+  "name": "FITOLOGY – Pune",
+  "description": "A modern fitness centre in Pune dedicated to strength training, conditioning, and personal transformation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
